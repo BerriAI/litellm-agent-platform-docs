@@ -22,6 +22,10 @@
   "appearance": {
     "default": "light"
   },
+  "banner": {
+    "content": "LiteLLM Agent Platform has been superseded by [Moyai](https://github.com/BerriAI/moyai). See the [Moyai docs](https://docs.litellm.ai/docs/self_hosted_coding_agents/moyai) to get started.",
+    "dismissible": false
+  },
   "api": {
     "openapi": "openapi.json",
     "playground": {
@@ -35,7 +39,7 @@
   "navbar": {
     "primary": {
       "type": "github",
-      "href": "https://github.com/LiteLLM-Labs/litellm-agent-platform"
+      "href": "https://github.com/BerriAI/moyai"
     }
   },
   "navigation": {
